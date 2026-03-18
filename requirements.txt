@@ -1,0 +1,2 @@
+# Server has no external dependencies beyond the Python 3.10+ standard library.
+# pygame is only needed by the client.
